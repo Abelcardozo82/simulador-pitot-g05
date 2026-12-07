@@ -1,4 +1,4 @@
-"""Simulador térmico unidimensional de un tubo Pitot (Revisión 2).
+"""Simulador térmico unidimensional de un tubo Pitot.
 
 Trabajo Práctico Final - Programación y Análisis Numérico.
 Universidad Tecnológica Nacional - Facultad Regional Haedo.
@@ -190,8 +190,8 @@ def renderizar_aplicacion():
     """Construye la interfaz interactiva en Streamlit."""
     params = ParametrosPitot()
 
-    set_page_config(page_title="Simulación Pitot 1D (Rev. 2)", layout="wide")
-    title("Sistema Anti-hielo de Tubo Pitot 1D — Revisión 2")
+    set_page_config(page_title="Simulación Pitot 1D", layout="wide")
+    title("Sistema Anti-hielo de Tubo Pitot 1D")
     markdown(
         "**Desarrollo Numérico (UTN FRH):** Madrid López, Samir | "
         "Croci, Gonzalo Esteban | Cardozo, Abel Alejandro  \n"
